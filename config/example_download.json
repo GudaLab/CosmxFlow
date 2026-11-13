@@ -1,0 +1,8 @@
+{
+  "base_url": "https://www.gudalab-rtools.net/CosmxFlow/example_data",
+  "file": "CSMI-DAVis_example_liver.zip",
+  "sha256": "",
+  "size_mb": 30,
+  "cells": 1371,
+  "note": "Bundle the example with scripts/package_example.R, put the ZIP in www/example_data of the deployed app (served at <base_url>/<file>) and set its SHA-256 here. Until then the example must be present in data/example (scripts/fetch_cosmx.py and scripts/prepare_cosmx_example.R)."
+}
