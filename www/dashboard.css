@@ -1,0 +1,111 @@
+/* Shared VisiumFlow / GeomxFlow palette and dashboard spacing. */
+body,.content-wrapper,.right-side{background:#f4f6f9;color:#2c3e50}
+.skin-black .main-header .logo,.skin-black .main-header .navbar{background:#fff;color:#2c3e50}
+.skin-black .main-sidebar{background:#222d32}
+.skin-black .sidebar-menu>li>a,.skin-black .treeview-menu>li>a{color:#b8c7ce;white-space:normal;line-height:1.35}
+.skin-black .sidebar-menu>li.active>a,.skin-black .sidebar-menu>li:hover>a{background:#1e282c;color:#fff;border-left-color:#3c8dbc}
+.skin-black .sidebar-menu>li>.treeview-menu{background:#2c3b41}
+.box{border-radius:4px;box-shadow:0 1px 3px #0000001a;overflow:visible}
+.box.box-solid.box-primary{border:1px solid #3c8dbc}
+.box.box-solid.box-primary>.box-header{background:#3c8dbc!important;color:#fff!important}
+.box.box-solid.box-warning{border:1px solid #FFA500}
+.box.box-solid.box-warning>.box-header{background:#FFA500!important;color:#2b2b2b!important}
+.box.box-solid.box-success{border:1px solid #008000}
+.box.box-solid.box-success>.box-header{background:#008000!important;color:#fff!important}
+.box-header .box-title{font-size:16px;font-weight:600;white-space:normal;padding-right:85px}
+.box-header .btn-box-tool{color:inherit!important;font-size:14px;padding:3px 8px}
+.box-header .btn-box-tool:hover{background:#ffffff33}
+.box-body{background:#fff}.box.collapsed-box>.box-body{display:none}
+.btn{border-radius:4px;white-space:normal}.btn-primary,.btn-accent{background:#3c8dbc!important;border-color:#367fa9!important;color:white!important}
+.btn-success,.shiny-download-link{background:#00a65a!important;border-color:#008d4c!important;color:#fff!important}
+.shiny-download-link{margin:4px 0}.shiny-download-link:hover{background:#008d4c!important}
+.xs-hero{background:linear-gradient(120deg,#1f3b57,#3c8dbc)!important;border-radius:6px;padding:28px 30px!important;min-height:0!important;margin-bottom:18px}
+.xs-hero h1{font-size:34px!important;color:white}.xs-hero h3{font-size:18px;color:#fff}.xs-hero p{font-size:15px;color:#fff}
+.xs-home-actions{display:flex;gap:10px;flex-wrap:wrap}.xs-home-actions .btn-accent{background:white!important;color:#1f3b57!important;border-color:white!important}
+.xs-home-actions .btn-outline{background:#ffffff20;color:white;border-color:#ffffff88}
+.xs-module-card{border-radius:4px!important;border-left:4px solid #3c8dbc!important;box-shadow:0 1px 3px #00000012!important}
+.xs-module-card>i{color:#3c8dbc!important}.small-box{border-radius:6px}
+.content h2{font-size:22px;font-weight:600;color:#2c3e50}.content h3{color:#2c3e50}.xs-hero h3{color:#fff}
+.dataTables_wrapper{margin-left:0!important}table.dataTable{width:100%!important}table.dataTable th,table.dataTable td{text-align:left!important}
+table.dataTable thead th{background:#eaf5ee;color:#174d2c;border-bottom:2px solid #008000!important}
+table.dataTable tbody tr:hover{background:#edf6fb!important}
+
+.csmi-run-badge{background:#3c8dbc;color:white;border-radius:9px;padding:1px 6px;margin-left:6px;font-size:11px}
+
+#current_run,#session_info{white-space:pre-wrap;word-break:break-word;background:#f8fafc;border:1px solid #d9e6ef}
+.content{padding-bottom:110px}.xs-plot-wrap{background:white;border:1px solid #eee}
+@media(max-width:767px){.xs-module-grid{grid-template-columns:1fr!important}.xs-hero{padding:20px!important}.xs-header-badge{display:none!important}}
+
+/* Override the older light sidebar chrome, including its important declarations. */
+.skin-black .main-header .logo,.skin-black .main-header .navbar{background:#fff!important;color:#2c3e50!important}
+.skin-black .main-sidebar{background:#222d32!important;color:#b8c7ce!important}
+.skin-black .sidebar-menu>li>a,.skin-black .sidebar-menu .treeview-menu>li>a{color:#b8c7ce!important}
+.skin-black .sidebar-menu>li.active>a,.skin-black .sidebar-menu>li:hover>a,.skin-black .sidebar-menu .treeview-menu>li.active>a{background:#1e282c!important;color:white!important;border-left-color:#3c8dbc!important}
+.skin-black .sidebar-menu>li>.treeview-menu{background:#2c3b41!important}
+.xs-eyebrow{color:#d6e9f5!important}.xs-header-badge{color:#2c3e50!important}
+
+.csmi-settings-column>.box,.csmi-results-column>.box{width:100%}
+.csmi-settings-column .action-button{width:100%;margin-bottom:8px}
+.csmi-results-column .shiny-plot-output{max-width:100%}
+
+/* VisiumFlow Live Console */
+              .vstdavis-console-note { color: #555555; margin-bottom: 8px; }
+              .vstdavis-console-toolbar {
+                display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px;
+                margin-bottom: 8px;
+              }
+              .vstdavis-console-toolbar label { font-weight: normal; margin: 0; cursor: pointer; }
+              .vstdavis-console-toolbar input[type='checkbox'] { margin: 0 4px 0 0; vertical-align: -1px; }
+              .vstdavis-console-toolbar select { width: auto; display: inline-block; }
+              .vstdavis-console-toolbar .vstdavis-console-count { color: #6e7781; font-size: 12px; margin-left: auto; }
+              .vstdavis-console-legend { font-size: 12px; color: #555555; margin-bottom: 6px; }
+              .vstdavis-console-legend span { margin-right: 14px; white-space: nowrap; }
+              .vstdavis-console-legend span::before {
+                content: ''; display: inline-block; width: 9px; height: 9px; border-radius: 2px;
+                margin-right: 5px; vertical-align: 0; background: currentColor;
+              }
+              .vstdavis-console {
+                height: 520px; overflow: auto; margin: 0;
+                background: #fbfbfb; color: #1f1f1f;
+                border: 1px solid #d0d7de; border-radius: 4px; padding: 8px 12px;
+                font-family: Consolas, 'Lucida Console', Menlo, Monaco, 'Courier New', monospace;
+                font-size: 12.5px; line-height: 1.45;
+                white-space: pre-wrap; word-break: break-word; overflow-wrap: anywhere;
+              }
+              .vstdavis-console.nowrap { white-space: pre; word-break: normal; overflow-wrap: normal; }
+              .vstdavis-console:focus { outline: 2px solid #2fa4e7; outline-offset: 1px; }
+              .vstdavis-console .cl { min-height: 1.45em; }
+              .cl-cmd { color: #0451a5; }
+              .cl-out { color: #1f1f1f; }
+              .cl-message { color: #a3420b; }
+              .cl-warning { color: #8a5a00; }
+              .cl-error { color: #c62828; font-weight: 600; background: #fdecea; }
+              .cl-success { color: #1a7f37; }
+              .cl-click { color: #1a7f37; font-weight: 600; }
+              .cl-nav { color: #6f42c1; }
+              .cl-event { color: #57606a; }
+              .cl-info { color: #6e7781; font-style: italic; }
+              .vstdavis-console.filter-actions .cl:not(.cl-click):not(.cl-nav):not(.cl-event):not(.cl-success):not(.cl-error) { display: none; }
+              .vstdavis-console.filter-commands .cl:not(.cl-cmd):not(.cl-click) { display: none; }
+              .vstdavis-console.filter-issues .cl:not(.cl-warning):not(.cl-error) { display: none; }
+
+.xs-stage{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;margin:7px 0 14px}
+.xs-stage .progress{height:20px;margin-bottom:8px;background:#f5f5f5;border-radius:4px;overflow:hidden;box-shadow:inset 0 1px 2px #0000001a}
+.xs-stage .progress-bar{height:100%;font-size:12px;line-height:20px;color:#fff;text-align:center;box-shadow:inset 0 -1px 0 #00000026;transition:width .3s ease}
+.xs-stage .progress-bar:not(.progress-bar-success):not(.progress-bar-danger):not(.progress-bar-warning){background-color:#3c8dbc}
+.xs-stage .progress-bar-success{background-color:#00a65a}.xs-stage .progress-bar-danger{background-color:#dd4b39}.xs-stage .progress-bar-warning{background-color:#f39c12}
+.xs-stage .progress-bar-striped{background-image:linear-gradient(45deg,#ffffff26 25%,transparent 25%,transparent 50%,#ffffff26 50%,#ffffff26 75%,transparent 75%,transparent);background-size:40px 40px}
+.xs-stage .xs-stage-label{font-size:13px;color:#555;white-space:pre-wrap}
+.vst-cancel-row{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:2px 0 14px}
+.vst-cancel-row .help-block{margin:0;flex:1 1 260px}
+#shiny-tab-console pre{white-space:pre-wrap;word-break:break-word;font-size:12px}
+.csmi-communication-pair .box-body>.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.csmi-communication-pair .box-body>.row>div{width:auto;padding:0 4px}
+.csmi-communication-pair .box-body>.row>div:last-child{grid-column:span 2}
+@media(max-width:1250px){.csmi-communication-pair>.col-sm-6{width:100%}}
+
+/* Bootstrap clearfix pseudo-elements must not become export-toolbar grid cells. */
+.csmi-communication-pair .box-body>.row{margin:0;width:100%}
+.csmi-communication-pair .box-body>.row::before,.csmi-communication-pair .box-body>.row::after{display:none}
+.csmi-communication-pair .box-body>.row>div{float:none;min-width:0}
+.csmi-communication-pair .form-control{width:100%;min-width:0}
